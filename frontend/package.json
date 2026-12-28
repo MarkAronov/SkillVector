@@ -57,7 +57,7 @@
 		"@scalar/api-reference-react": "0.9.101",
 		"@tailwindcss/vite": "^4.3.5",
 		"@tanstack/react-query": "^5.108.4",
-		"@tanstack/react-router": "^1.171.0",
+		"@tanstack/react-router": "^1.172.1",
 		"@types/d3-path": "^3.1.1",
 		"axios": "^1.22.0",
 		"class-variance-authority": "^0.7.1",

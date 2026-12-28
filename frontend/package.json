@@ -95,7 +95,7 @@
 		"axe-core": "4.14.1",
 		"baseline-browser-mapping": "^2.11.45",
 		"chrome-launcher": "1.2.3",
-		"globals": "^17.15.0",
+		"globals": "^17.15.1",
 		"lighthouse": "13.9.0",
 		"puppeteer": "25.19.0",
 		"storybook": "10.6.11",
